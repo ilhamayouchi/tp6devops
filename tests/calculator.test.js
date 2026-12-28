@@ -6,7 +6,9 @@ describe('Calculator', () => {
   });
 
   test('soustraction de deux nombres', () => {
-    expect(subtract(10, 4)).toBe(
+    expect(subtract(10, 4)).toBe(6);
+  });
+
   test('multiplication de deux nombres', () => {
     expect(multiply(2, 3)).toBe(6);
   });
