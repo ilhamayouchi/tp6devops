@@ -1,6 +1,4 @@
-# TP 6 DevOps — Tests et intégration continue
-
-[![CI](https://github.com/ilhamayouchi/tp6devops/actions/workflows/ci.yml/badge.svg)](https://github.com/ilhamayouchi/tp6devops/actions/workflows/ci.yml)
+# TP 6 DevOps : Automatisation des tests dans un pipeline CI avec GitHub Actions
 
 Cette calculatrice Node.js expose trois fonctions dans `src/calculator.js` : `add`, `subtract` et `multiply`. Jest vérifie chaque opération.
 
@@ -25,5 +23,3 @@ Ouvrir `coverage/lcov-report/index.html` pour explorer la couverture.
 ## Rapports
 
 À chaque push sur `main` et pour chaque pull request vers cette branche, GitHub Actions installe les dépendances avec `npm ci` sous Node.js 18 et lance Jest. Dans le résumé de l’exécution, télécharger **test-report** pour le XML JUnit ou **coverage-report** pour les fichiers HTML et LCOV. Les rapports sont archivés même si un test échoue.
-
-![Capture du rapport de couverture Jest](rapport.png)
