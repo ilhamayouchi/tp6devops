@@ -1,0 +1,27 @@
+{
+  "name": "tp6devops",
+  "version": "1.0.0",
+  "description": "Calculatrice Node.js - Jest et intégration continue avec GitHub Actions",
+  "main": "src/calculator.js",
+  "scripts": {
+    "test": "jest --verbose",
+    "test:coverage": "jest --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ilhamayouchi/tp6devops.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ilhamayouchi/tp6devops/issues"
+  },
+  "homepage": "https://github.com/ilhamayouchi/tp6devops#readme",
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "jest-cli": "^30.5.2",
+    "jest-junit": "^17.0.0"
+  }
+}
