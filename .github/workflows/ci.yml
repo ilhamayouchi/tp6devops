@@ -31,6 +31,9 @@ jobs:
       - name: Run coverage
         if: always()
         run: npm run test:coverage
+      - name: Capture du rapport HTML
+        if: always() && hashFiles('coverage/lcov-report/index.html') != ''
+        run: google-chrome --headless --no-sandbox --window-size=1100,420 --screenshot=coverage/rapport.png "file://$PWD/coverage/lcov-report/index.html"
       - name: Upload coverage report
         if: always()
         uses: actions/upload-artifact@v4
@@ -38,3 +41,4 @@ jobs:
           name: coverage-report
           path: coverage/
           if-no-files-found: error
+
