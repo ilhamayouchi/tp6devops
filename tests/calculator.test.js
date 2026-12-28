@@ -1,4 +1,4 @@
-const { add, subtract } = require('../src/calculator');
+const { add, subtract, multiply } = require('../src/calculator');
 
 describe('Calculator', () => {
   test('addition de deux nombres positifs', () => {
@@ -6,6 +6,8 @@ describe('Calculator', () => {
   });
 
   test('soustraction de deux nombres', () => {
-    expect(subtract(10, 4)).toBe(6);
+    expect(subtract(10, 4)).toBe(
+  test('multiplication de deux nombres', () => {
+    expect(multiply(2, 3)).toBe(6);
   });
 });
